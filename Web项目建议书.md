@@ -33,9 +33,24 @@
 　　首页对优秀的博文进行推荐，主要根据用户对文章的点击浏览和评论次数对文章进行排序，排名前十的文章可以入选文章推荐。另外，根据用户发表文章时归类的标签可以划分不同的模块，用户可以选择自己感兴趣的分类进行浏览。  
 ## 五、项目描述(the project description) 
 　　（一）开发语言  
-本项目使用html语言配合bootstrap框架来构建前端页面，使用PHP，JavaScript等语言进行对内部逻辑的操作和实现。  
+本项目使用html，css书写前端页面，使用JavaScript等语言进行对内部逻辑的操作和实现。  
 　　（二）系统架构  
-MySQL数据库 + Windows IIS + flask  
+语言：Python
+IDE：Pycharm
+Web框架：Flask
+模板引擎：Jinja2
+数据库连接：SQLAlchemy
+数据库：MySQL
+注册登录：Flask-Login
+Web应用服务器：Gunicorn
+HTTP服务器 ：Nginx
+    （三）部分技术细节：
+MVC，前后端分离
+Flash Message传递消息
+Flask-Script在命令行做一些管理操作
+SQLAlchemy采用了对象关系映射（Object-Relational Mapping, ORM）
+密码salt加密
+AJAX异步数据交互 
 ## 六、预算(the budget)
 　　服务器	暂无	-
 　　域名	暂无	-
